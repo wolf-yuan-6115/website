@@ -46,11 +46,10 @@ const alternateUrls = { en: "/404/", "zh-tw": "/zh-tw/404/" };
   noindex
   alternateUrls={alternateUrls}
 >
-  <main
-    class="grid h-full place-items-center content-center gap-y-12"
-  >
-    <h1 class="text-6xl font-extrabold md:text-7xl">{page.heading}</h1
-    >
+  <main class="grid h-full place-items-center content-center gap-y-12">
+    <h1 class="text-6xl font-extrabold md:text-7xl">
+      {page.heading}
+    </h1>
     <div class="grid grid-cols-2 gap-x-4">
       <Button link={getLocalePath(locale)}>{page.back}</Button>
       <Button

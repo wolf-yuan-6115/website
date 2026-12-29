@@ -77,16 +77,16 @@ const coverAlt = locale === "en" ? "Cover for article" : "文章封面：";
               {frontmatter.description}
             </p>
             <p class="py-2 text-sm text-gray-400 md:text-lg">
-              {t.modified}<time
-                datetime={frontmatter.modifiedDate.toISOString()}
-                >{lastModified}</time
-              >
+              {t.modified}
+              <time datetime={frontmatter.modifiedDate.toISOString()}>
+                {lastModified}
+              </time>
             </p>
             <p class="text-sm text-gray-500 md:text-base">
-              {t.created}<time
-                datetime={frontmatter.publishDate.toISOString()}
-                >{created}</time
-              >
+              {t.created}
+              <time datetime={frontmatter.publishDate.toISOString()}>
+                {created}
+              </time>
             </p>
             <div class="mt-6">
               <PostTags
@@ -99,58 +99,53 @@ const coverAlt = locale === "en" ? "Cover for article" : "文章封面：";
       </div>
 
       <div class="mx-7">
-        {
-          headings.length > 1 && (
-            <aside
-              class="rounded-xl bg-gray-800"
-              aria-labelledby="table-of-contents"
+        {headings.length > 1 && (
+          <aside
+            class="rounded-xl bg-gray-800"
+            aria-labelledby="table-of-contents"
+          >
+            <h2
+              id="table-of-contents"
+              class="border-b-2 border-b-gray-600 px-6 py-4 text-2xl font-bold"
             >
-              <h2
-                id="table-of-contents"
-                class="border-b-2 border-b-gray-600 px-6 py-4 text-2xl font-bold"
-              >
-                {t.toc}
-              </h2>
-              <ul class="list-inside list-disc space-y-1 px-6 py-4 text-sm sm:text-base">
-                {headings.map((heading) => (
-                  <li
-                    style={{
-                      paddingLeft: `${(heading.depth - 2) * 4 * 0.25}rem`,
-                    }}
+              {t.toc}
+            </h2>
+            <ul class="list-inside list-disc space-y-1 px-6 py-4 text-sm sm:text-base">
+              {headings.map((heading) => (
+                <li
+                  style={{
+                    paddingLeft: `${(heading.depth - 2) * 4 * 0.25}rem`,
+                  }}
+                >
+                  <a
+                    href={`#${heading.slug}`}
+                    class="transition-colors hover:text-gray-300"
                   >
-                    <a
-                      href={`#${heading.slug}`}
-                      class="transition-colors hover:text-gray-300"
-                    >
-                      {heading.text}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          )
-        }
+                    {heading.text}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )}
 
         <div class="markdown-content mt-8">
           <slot />
         </div>
 
         <footer class="mt-6 border-t-2 border-gray-600 py-16">
-          <h2
-            class="pb-4 text-center text-xl font-semibold md:text-2xl"
-          >
+          <h2 class="pb-4 text-center text-xl font-semibold md:text-2xl">
             {t.chatWithMe}
           </h2>
-          <p
-            class="text-center text-lg font-semibold text-gray-400 md:text-xl"
-          >
+          <p class="text-center text-lg font-semibold text-gray-400 md:text-xl">
             {t.sendAnEmail}{" "}
             <a
               href="mailto:me@wolf-yuan.dev?subject=I%20have%20some%20ideas!"
               class="underline decoration-gray-500 decoration-dotted underline-offset-4 transition-colors duration-100 hover:decoration-white"
             >
-              me@wolf-yuan.dev</a
-            >!
+              me@wolf-yuan.dev
+            </a>
+            !
           </p>
         </footer>
       </div>

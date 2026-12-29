@@ -158,8 +158,7 @@ export const sectionizeHeadings = defineHastPlugin({
     filter: HEADING_TAGS,
     visit(node, context) {
       const parent = context.parent(node) as
-        | Readonly<ParentNode>
-        | undefined;
+        Readonly<ParentNode> | undefined;
 
       if (
         !parent ||

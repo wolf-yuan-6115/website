@@ -59,42 +59,41 @@ const alternateUrls = { en: "/blog/", "zh-tw": "/zh-tw/blog/" };
   isBlog
 >
   <main>
-    <h1 class="py-6 text-2xl font-bold md:text-3xl">{page.heading}</h1
-    >
+    <h1 class="py-6 text-2xl font-bold md:text-3xl">
+      {page.heading}
+    </h1>
     <p class="pb-4 text-gray-300">{page.description}</p>
 
-    {
-      latestPost ? (
-        <>
-          <PostCard
-            entry={latestPost}
-            locale={locale}
-            featured
-            latestLabel={page.latest}
-            coverAlt={page.coverAlt}
-          />
+    {latestPost ? (
+      <>
+        <PostCard
+          entry={latestPost}
+          locale={locale}
+          featured
+          latestLabel={page.latest}
+          coverAlt={page.coverAlt}
+        />
 
-          {olderPosts.length > 0 && (
-            <>
-              <div class="mx-auto mt-12 mb-2 h-0.5 w-full rounded-full bg-gray-500" />
-              <h2 class="pt-6 text-xl text-gray-300 md:text-2xl">
-                {page.older}
-              </h2>
-              <div class="mt-6 flex flex-col gap-8">
-                {olderPosts.map((entry) => (
-                  <PostCard
-                    entry={entry}
-                    locale={locale}
-                    coverAlt={page.coverAlt}
-                  />
-                ))}
-              </div>
-            </>
-          )}
-        </>
-      ) : (
-        <p class="py-12 text-gray-300">{t.noPosts}</p>
-      )
-    }
+        {olderPosts.length > 0 && (
+          <>
+            <div class="mx-auto mt-12 mb-2 h-0.5 w-full rounded-full bg-gray-500" />
+            <h2 class="pt-6 text-xl text-gray-300 md:text-2xl">
+              {page.older}
+            </h2>
+            <div class="mt-6 flex flex-col gap-8">
+              {olderPosts.map((entry) => (
+                <PostCard
+                  entry={entry}
+                  locale={locale}
+                  coverAlt={page.coverAlt}
+                />
+              ))}
+            </div>
+          </>
+        )}
+      </>
+    ) : (
+      <p class="py-12 text-gray-300">{t.noPosts}</p>
+    )}
   </main>
 </SiteLayout>

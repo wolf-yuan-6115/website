@@ -19,9 +19,7 @@ const alternateLocale: Locale = locale === "en" ? "zh-tw" : "en";
 const alternateUrl = alternateUrls[alternateLocale];
 ---
 
-{
-  /* Keep background-size inline because Tailwind parses this value as a position. */
-}
+{/* Keep background-size inline because Tailwind parses this value as a position. */}
 <nav
   class={twMerge(
     "js:nav-container bg-linear-to-b from-gray-950/85 via-transparent to-transparent bg-bottom top-0 z-10 flex justify-center duration-300 transition-all",
@@ -29,9 +27,7 @@ const alternateUrl = alternateUrls[alternateLocale];
   )}
   style={{ backgroundSize: "100% 200%" }}
 >
-  <div
-    class="js:nav-padding z-30 w-full max-w-7xl px-5 py-6 duration-300"
-  >
+  <div class="js:nav-padding z-30 w-full max-w-7xl px-5 py-6 duration-300">
     <div class="flex justify-between">
       <div>
         <div class="flex flex-row items-center gap-4">
@@ -45,20 +41,14 @@ const alternateUrl = alternateUrls[alternateLocale];
                 class="h-9 w-9 object-fill"
                 loading="eager"
               />
-              <p class="sr-only">
-                {t.imageAlt}
-              </p>
+              <p class="sr-only">{t.imageAlt}</p>
             </div>
           </a>
           <a href={getLocalePath(locale)} data-astro-prefetch>
-            <div
-              class="js:nav-title text-lg font-bold opacity-0 transition-opacity duration-300 sm:opacity-0"
-            >
+            <div class="js:nav-title text-lg font-bold opacity-0 transition-opacity duration-300 sm:opacity-0">
               Wolf Yuan
             </div>
-            <p class="sr-only">
-              {t.imageAlt}
-            </p>
+            <p class="sr-only">{t.imageAlt}</p>
           </a>
         </div>
       </div>
@@ -78,34 +68,30 @@ const alternateUrl = alternateUrls[alternateLocale];
               </div>
             </a>
           </div>
-          {
-            alternateUrl && (
-              <div>
-                <a
-                  href={alternateUrl}
-                  class="text-gray-300 duration-300 hover:text-gray-50"
-                >
-                  <div class="flex items-center justify-between md:gap-2">
-                    <Icon
-                      name="material-symbols:translate-rounded"
-                      class="text-lg md:text-base"
-                    />
-                    <p class="sr-only inline md:not-sr-only">
-                      {t.switchLanguage}
-                    </p>
-                  </div>
-                </a>
-              </div>
-            )
-          }
+          {alternateUrl && (
+            <div>
+              <a
+                href={alternateUrl}
+                class="text-gray-300 duration-300 hover:text-gray-50"
+              >
+                <div class="flex items-center justify-between md:gap-2">
+                  <Icon
+                    name="material-symbols:translate-rounded"
+                    class="text-lg md:text-base"
+                  />
+                  <p class="sr-only inline md:not-sr-only">
+                    {t.switchLanguage}
+                  </p>
+                </div>
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </div>
   </div>
 
-  <div
-    class="blur-container absolute top-0 left-0 z-20 h-full w-full"
-  >
+  <div class="blur-container absolute top-0 left-0 z-20 h-full w-full">
     <div class="blur-filter"></div>
     <div class="blur-filter"></div>
     <div class="blur-filter"></div>

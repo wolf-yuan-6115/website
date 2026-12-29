@@ -35,32 +35,29 @@ const t = getMessages(locale).card;
     <div class="grid min-h-72 md:min-h-64">
       <div>
         <div class="grid grid-flow-col">
-          <p
-            class="my-auto place-self-start text-lg font-semibold md:text-xl"
-          >
+          <p class="my-auto place-self-start text-lg font-semibold md:text-xl">
             {title}
           </p>
           <div class="place-self-end text-xl md:text-2xl">
-            {icons.map((i) => <Icon name={i} class="mx-2 inline" />)}
+            {icons.map((i) => (
+              <Icon name={i} class="mx-2 inline" />
+            ))}
           </div>
         </div>
         <p class="py-4 text-sm md:text-base">{description}</p>
-        {
-          appearedIn && (
-            <p class="pt-2 text-sm md:text-base">
-              <Icon
-                name="material-symbols:bolt-rounded"
-                class="inline"
-              />
-              {t.appeared} <span class="font-bold">{appearedIn}</span>
-              {t.appearedAfter}
-            </p>
-          )
-        }
+        {appearedIn && (
+          <p class="pt-2 text-sm md:text-base">
+            <Icon
+              name="material-symbols:bolt-rounded"
+              class="inline"
+            />
+            {t.appeared} <span class="font-bold">{appearedIn}</span>
+            {t.appearedAfter}
+          </p>
+        )}
       </div>
       <div class="w-full place-self-end text-sm">
-        {t.link}{" "}
-        <span class="font-bold">{linkDescription}</span>
+        {t.link} <span class="font-bold">{linkDescription}</span>
         <Icon
           name="material-symbols:arrow-forward-rounded"
           class="inline"
