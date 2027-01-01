@@ -9,7 +9,7 @@
         "@astrojs/mdx": "8.1.6",
         "@astrojs/rss": "4.0.19",
         "@astrojs/sitemap": "3.7.5",
-        "@fontsource-variable/jetbrains-mono": "^5.3.0",
+        "@fontsource-variable/jetbrains-mono": "^6.0.0",
         "@shikijs/transformers": "^4.6.0",
         "@tailwindcss/vite": "^4.3.5",
         "astro": "7.4.12",
@@ -243,7 +243,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@fontsource-variable/jetbrains-mono": ["@fontsource-variable/jetbrains-mono@5.3.0", "", {}, "sha512-F32xpS2NsGYoQi2ADSkKTgpJj7ozajsGgDJ8woTnqjmIB+dxDIqImjl4pXZVEExu8UFZ2ndhmX18EBS/hdz3Lw=="],
+    "@fontsource-variable/jetbrains-mono": ["@fontsource-variable/jetbrains-mono@6.0.3", "", {}, "sha512-XZiuWH+HXF2s0GmKXoNvMbKD7bMDPa027GpRsRdb6oly4OrgXtQ8lx0D0vXd8JGXi6jEZwIUTDYZsYE142bIkQ=="],
 
     "@iconify-json/flagpack": ["@iconify-json/flagpack@1.2.10", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-Bw2jyx/bHHEiIDUKEpDXndD8ODUdoU7EAY96Fv0Yj1hW/xa5TQKV3xuXBu6CYXvQnQApKeAoV82SeIQiPk9jsw=="],
 
